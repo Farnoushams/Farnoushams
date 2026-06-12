@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Farnoush Shamsazad 👋
 
-<!--
-**Farnoushams/Farnoushams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineer and Researcher at the University of Pavia, Italy.
 
-Here are some ideas to get you started:
+## Research Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI for Power Electronics
+- Fault Diagnosis
+- Digital Twin Systems
+- Predictive Maintenance
+- Deep Learning
+- Transformer Architectures
+
+## Technical Skills
+
+### Programming
+- Python
+- MATLAB
+- TensorFlow
+- PyTorch
+
+### Engineering
+- Power Electronics
+- Digital Twin
+- Signal Processing
+- Converter Monitoring
+
+## Current Projects
+
+- CHB Fault Diagnosis
+- Transformer-Based Monitoring
+- AI-Enhanced Digital Twin
+
+## Contact
+
+📍 Pavia, Italy
+
+🔗 LinkedIn: https://www.linkedin.com/in/farnoush-shamsazad-9929ba60/
